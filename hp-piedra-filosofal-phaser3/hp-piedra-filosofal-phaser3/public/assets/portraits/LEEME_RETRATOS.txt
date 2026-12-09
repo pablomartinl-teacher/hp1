@@ -1,0 +1,4 @@
+Coloca aquí los retratos expresivos de diálogo (bustos transparentes de aprox. 320x320 px):
+- harry_normal.webp, harry_sorpresa.webp
+- hermione_normal.webp, hermione_seria.webp
+- ron_normal.webp, ron_asustado.webp

@@ -1,0 +1,20 @@
+{
+  "name": "hp-piedra-filosofal-25d",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Aventura 2.5D tradigital en Phaser 3 + Vite optimizada para móvil y tablet",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "inkjs": "^2.3.2",
+    "phaser": "^3.87.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.11",
+    "vite-plugin-pwa": "^0.21.1"
+  }
+}

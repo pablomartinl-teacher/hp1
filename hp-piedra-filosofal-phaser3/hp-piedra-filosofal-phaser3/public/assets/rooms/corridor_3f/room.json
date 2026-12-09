@@ -1,0 +1,146 @@
+{
+  "id": "corridor_3f",
+  "chapter": 9,
+  "title": "Capítulo 9 · Pasillo del Tercer Piso",
+  "subtitle": "Noche del Duelo a Medianoche",
+  "theme": "hogwarts_corridor",
+  "surface": "stone",
+  "worldWidth": 1920,
+  "worldHeight": 720,
+  "ambientColor": "0xB89EB2",
+  "playerSprite": "char_harry",
+  "companions": [
+    "hermione",
+    "ron"
+  ],
+  "introNode": "intro_corridor_3f",
+  "layers": {
+    "backdrop": "assets/rooms/corridor_3f/mid_street.webp",
+    "backdropNormal": "assets/rooms/corridor_3f/mid_street_n.webp",
+    "foreground": "assets/rooms/corridor_3f/fg_curtain.webp"
+  },
+  "walkbox": {
+    "yMin": 475,
+    "yMax": 675,
+    "scaleMin": 0.8,
+    "scaleMax": 1.14,
+    "polygon": [
+      {
+        "x": 95,
+        "y": 485
+      },
+      {
+        "x": 1825,
+        "y": 485
+      },
+      {
+        "x": 1860,
+        "y": 675
+      },
+      {
+        "x": 70,
+        "y": 675
+      }
+    ],
+    "obstacles": []
+  },
+  "spawns": {
+    "entry_left": {
+      "x": 220,
+      "y": 585
+    },
+    "near_door": {
+      "x": 1620,
+      "y": 565
+    }
+  },
+  "lights": [
+    {
+      "x": 380,
+      "y": 290,
+      "radius": 340,
+      "color": "0xFFC978",
+      "intensity": 1.4,
+      "flicker": true
+    },
+    {
+      "x": 960,
+      "y": 285,
+      "radius": 340,
+      "color": "0xFFC978",
+      "intensity": 1.35,
+      "flicker": true
+    },
+    {
+      "x": 1540,
+      "y": 290,
+      "radius": 360,
+      "color": "0x75E1DB",
+      "intensity": 1.1,
+      "flicker": false
+    }
+  ],
+  "hideSpots": [
+    {
+      "id": "tapiz_verde",
+      "x": 744,
+      "y": 505,
+      "radius": 78,
+      "label": "Ocultarse tras el tapiz"
+    }
+  ],
+  "patrols": [
+    {
+      "id": "filch",
+      "sprite": "char_filch",
+      "speed": 92,
+      "pauseMs": 1400,
+      "visionRange": 265,
+      "waypoints": [
+        {
+          "x": 1540,
+          "y": 565
+        },
+        {
+          "x": 920,
+          "y": 565
+        }
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "tapiz_info",
+      "x": 744,
+      "y": 330,
+      "interactX": 744,
+      "interactY": 510,
+      "radius": 65,
+      "label": "Tapiz verde",
+      "storyNode": "tapestry_hide"
+    },
+    {
+      "id": "retrato_caballero",
+      "x": 1095,
+      "y": 270,
+      "interactX": 1095,
+      "interactY": 510,
+      "radius": 65,
+      "label": "Retrato parlante",
+      "storyNode": "portrait_warning"
+    },
+    {
+      "id": "door_3f",
+      "x": 1765,
+      "y": 355,
+      "interactX": 1715,
+      "interactY": 540,
+      "radius": 88,
+      "label": "Puerta prohibida",
+      "storyNode": "door_3f_locked",
+      "spellReaction": {
+        "alohomora": "door_3f_opened"
+      }
+    }
+  ]
+}

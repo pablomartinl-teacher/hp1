@@ -1,0 +1,3 @@
+Coloca aquí tus personajes ilustrados en PNG o WebP con fondo transparente:
+- harry.webp / hermione.webp / ron.webp / filch.webp / dumbledore.webp
+Para animación fluida por piezas (capas, pelo, varita), puedes exportar JSON+atlas desde Spine 2D o DragonBones.

@@ -1,0 +1,2 @@
+Coloca aquí tus pistas reales (.ogg o .mp3) de música de cámara, lluvia, pasos y efectos mágicos.
+Mientras la carpeta esté vacía, AudioManager.js usa sonidos suaves sintetizados de respaldo.

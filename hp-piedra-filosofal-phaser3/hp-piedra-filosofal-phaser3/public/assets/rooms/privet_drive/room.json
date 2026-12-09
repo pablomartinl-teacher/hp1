@@ -1,0 +1,120 @@
+{
+  "id": "privet_drive",
+  "chapter": 1,
+  "title": "Capítulo 1 · Privet Drive, número 4",
+  "subtitle": "El niño que vivió",
+  "theme": "privet_drive",
+  "surface": "grass",
+  "worldWidth": 1920,
+  "worldHeight": 720,
+  "ambientColor": "0xA995B5",
+  "playerSprite": "char_dumbledore",
+  "companions": [],
+  "introNode": null,
+  "layers": {
+    "backdrop": "assets/rooms/privet_drive/mid_street.webp",
+    "backdropNormal": "assets/rooms/privet_drive/mid_street_n.webp",
+    "foreground": "assets/rooms/privet_drive/fg_curtain.webp"
+  },
+  "walkbox": {
+    "yMin": 495,
+    "yMax": 665,
+    "scaleMin": 0.82,
+    "scaleMax": 1.12,
+    "polygon": [
+      {
+        "x": 85,
+        "y": 500
+      },
+      {
+        "x": 1835,
+        "y": 500
+      },
+      {
+        "x": 1855,
+        "y": 665
+      },
+      {
+        "x": 65,
+        "y": 665
+      }
+    ],
+    "obstacles": []
+  },
+  "spawns": {
+    "entry_left": {
+      "x": 240,
+      "y": 575
+    }
+  },
+  "lights": [
+    {
+      "x": 280,
+      "y": 230,
+      "radius": 380,
+      "color": "0xFFC978",
+      "intensity": 1.5,
+      "flicker": true
+    },
+    {
+      "x": 760,
+      "y": 230,
+      "radius": 380,
+      "color": "0xFFC978",
+      "intensity": 1.5,
+      "flicker": true
+    },
+    {
+      "x": 1240,
+      "y": 230,
+      "radius": 380,
+      "color": "0xFFC978",
+      "intensity": 1.5,
+      "flicker": true
+    }
+  ],
+  "hideSpots": [],
+  "patrols": [],
+  "npcs": [
+    {
+      "id": "mcgonagall_cat",
+      "sprite": "char_cat_mcgonagall",
+      "x": 635,
+      "y": 465
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "cat_muro",
+      "x": 635,
+      "y": 445,
+      "interactX": 635,
+      "interactY": 530,
+      "radius": 68,
+      "label": "Gato atigrado",
+      "storyNode": "privet_cat_interact"
+    },
+    {
+      "id": "farola_1",
+      "x": 280,
+      "y": 265,
+      "interactX": 280,
+      "interactY": 525,
+      "radius": 72,
+      "label": "Farola (Apagador)",
+      "storyNode": "privet_lamp_interact",
+      "deluminatorLampIndex": 0
+    },
+    {
+      "id": "farola_2",
+      "x": 760,
+      "y": 265,
+      "interactX": 760,
+      "interactY": 525,
+      "radius": 72,
+      "label": "Farola (Apagador)",
+      "storyNode": "privet_lamp_interact",
+      "deluminatorLampIndex": 1
+    }
+  ]
+}
